@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Js-Game</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+<!-- Player One Name Input Start -->
+<div class="game-container" id="playerOneName">
+    <h1 class="heading">Wanna Play game?</h1>
+    <form>
+        <input
+            id="playerOneNameInput"
+            class="game-input"
+            type="text"
+            placeholder="What is your name?(player-1)"
+        />
+    </form>
+    <button id="playerOneNameBtn" class="game-btn">
+        Start Game
+    </button>
+    <h2 id="playerOneNameError" class="error-message" hidden>
+        Name Is Missing
+    </h2>
+</div>
+<!-- Player One Name Input End -->
+
+
+<!-- Player One Number Input Start -->
+<div class="game-container" id="playerOneNumber" hidden>
+    <h1 id="playerOneNumberHeading" class="heading">
+        Player - 1
+    </h1>
+    <form>
+        <input
+            id="playerOneNumInput"
+            class="game-input"
+            type="text"
+            placeholder="Give a number"
+        />
+    </form>
+    <button id="playerOneNumBtn" class="game-btn">
+        Let's Play
+    </button>
+    <h2 id="playerOneNumError" class="error-message" hidden >
+        Please give a number
+    </h2>
+</div>
+<!-- Player One Number Input End -->
+
+
+<!-- Player Two Name Input Start -->
+<div class="game-container" id="playerTwoName" hidden>
+    <h1 class="heading">Wanna Play game?</h1>
+    <form>
+        <input
+            id="playerTwoNameInput"
+            class="game-input"
+            type="text"
+            placeholder="What is your name?(player-2)"
+        />
+    </form>
+    <button id="playerTwoNameBtn" class="game-btn">
+        Start Game
+    </button>
+    <h2 id="playerTwoNameError" class="error-message" hidden>
+        Name Is Missing
+    </h2>
+</div>
+<!-- Player Two Name Input End -->
+
+<div class="game-container" id="playerTwoNumber">
+    <h1 id="playerTwoNumHeading" class="heading">
+        Player - 1
+    </h1>
+    <form>
+        <input
+            id="playerTwoNumInput"
+            class="game-input"
+            type="text"
+            placeholder="Give a number"
+        />
+    </form>
+    <button id="playerTwoNumBtn" class="game-btn">
+        Let's Play
+    </button>
+    <h2 id="playerTwoNumError" class="error-message" hidden>
+        Please give a number
+    </h2>
+</div>
+
+
+    <script src="./js/script.js"></script>
+</body>
+</html>

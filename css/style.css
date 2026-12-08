@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f5f5f5;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    width: 280px;
+    height: 190px;
+    margin: 25px auto 0;
+    padding: 58px 64px;
+    background: #fff;
+    text-align: center;
+    position: relative;
+    top: 15px;
+}
+
+.heading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+.game-input {
+    width: 100%;
+    height: 30px;
+    padding: 8px 12px;
+    border: 1px solid #eeeeee;
+    border-radius: 20px;
+    outline: none;
+    background: #fff;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+.game-input::placeholder {
+    color: #cccccc;
+}
+
+.game-btn {
+    width: 70px;
+    height: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #713bd0;
+    color: #fff;
+    font-size: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.error-message {
+    width: 100%;
+    height: 25px;
+    line-height: 25px;
+    margin: 10px 0 0;
+    background: #c92f32;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+
+
+
+#playerOneNumber {
+    width: 280px;
+    height: 190px;
+    margin: 25px auto 0;
+    padding: 58px 64px;
+    background: #fff;
+    text-align: center;
+}
+
+.heading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+.game-input {
+    width: 100%;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid #eeeeee;
+    border-radius: 20px;
+    outline: none;
+    background: #fff;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+.game-input::placeholder {
+    color: #ccc;
+}
+
+.game-btn {
+    width: 70px;
+    height: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #713bd0;
+    color: #fff;
+    font-size: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+.error-message {
+     width: 100%;
+    height: 25px;
+    line-height: 25px;
+    margin: 10px 0 0;
+    background: #c92f32;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 10px;
+}
+
+
+#playerTwoName {
+    width: 280px;
+    height: 190px;
+    margin: 25px auto 0;
+    padding: 58px 64px;
+    background: #fff;
+    text-align: center;
+}
+
+#playerTwoName .heading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+#playerTwoName .game-input {
+    width: 100%;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid #eeeeee;
+    border-radius: 20px;
+    outline: none;
+    background: #fff;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+#playerTwoName .game-input::placeholder {
+    color: #ccc;
+}
+
+#playerTwoName .game-btn {
+    width: 70px;
+    height: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #713bd0;
+    color: #fff;
+    font-size: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#playerTwoName .error-message {
+    width: 100%;
+    height: 25px;
+    line-height: 25px;
+    margin: 10px 0 0;
+    background: #c92f32;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#playerTwoNumber {
+    width: 280px;
+    height: 190px;
+    margin: 25px auto 0;
+    padding: 58px 64px;
+    background: #fff;
+    text-align: center;
+}
+
+#playerTwoNumber .heading {
+    font-size: 12px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+    white-space: nowrap;
+}
+
+#playerTwoNumber .game-input {
+    width: 100%;
+    height: 30px;
+    padding: 0 12px;
+    border: 1px solid #eeeeee;
+    border-radius: 20px;
+    outline: none;
+    background: #fff;
+    font-size: 9px;
+    margin-bottom: 15px;
+}
+
+#playerTwoNumber .game-input::placeholder {
+    color: #ccc;
+}
+
+#playerTwoNumber .game-btn {
+    width: 70px;
+    height: 15px;
+    border: none;
+    border-radius: 20px;
+    background: #713bd0;
+    color: #fff;
+    font-size: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#playerTwoNumber .error-message {
+    width: 100%;
+    height: 25px;
+    line-height: 25px;
+    margin: 10px 0 0;
+    background: #c92f32;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
